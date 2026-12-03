@@ -29,7 +29,10 @@ ALLOWED_HOSTS = []
 
 
 # Application definition
-
+#注册/安装子应用
+# 'INSTALLED_APPS` = Django 项目的加载清单
+# 加进去 → 启动项目的时候加载这个 app 的全部能力；
+# 不加 → Django 无视这个文件夹
 INSTALLED_APPS = [
     "django.contrib.admin",
     "django.contrib.auth",
@@ -37,6 +40,9 @@ INSTALLED_APPS = [
     "django.contrib.sessions",
     "django.contrib.messages",
     "django.contrib.staticfiles",
+    #'app01',
+     'app01.apps.App01Config',
+
 ]
 
 MIDDLEWARE = [
