@@ -1,0 +1,34 @@
+# JetBrains IDE
+.idea/
+*.iml
+*.iws
+*.ipr
+#是 PyCharm 本地配置，每个人电脑配置不一样，提交进去容易产生冲突，别人拉代码不需要你的 IDE 布局、断点、解释器配置。
+
+# 虚拟环境
+.venv/
+venv/
+env/
+#虚拟环境体积很大（几百 MB），不需要上传。别人拿到你的代码，自己新建虚拟环境、`pip install -r requirements.txt` 重新装包即可。
+
+# Django
+db.sqlite3
+db.sqlite3-journal
+#本地 sqlite 数据库，是你自己本地测试的数据。每个人本地应该有独立的测试库，不需要共享数据库文件；线上数据库也是单独部署的。
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+#python 运行时自动生成的字节码缓存，用来加速二次运行。代码一变缓存就失效，属于自动生成的垃圾文件。
+
+media/
+#一般用来存放用户上传的图片、附件，属于业务产生的资源
+
+# 日志
+*.log
+#程序运行产生的日志，本机调试看就行，不需要版本管理。
+
+# 系统垃圾文件
+#Windows、Mac 系统自动生成的缩略图缓存文件，和项目完全无关。
+Thumbs.db
+.DS_Store
